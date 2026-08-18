@@ -1,0 +1,15 @@
+.git
+.gitignore
+.github
+.gitpod.yml
+.gitpod.dockerfile
+.vscode
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.env
+env.py
+venv
+.venv
+db.sqlite3
